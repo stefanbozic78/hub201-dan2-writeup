@@ -251,3 +251,9 @@ nmap enumeracija
 - U SUID programima postaviti bezbedan, fiksan `PATH` (i očistiti okruženje) pre `execvp`.
 - Poligonski princip: lanac preseći na **svakoj karici** (ulaz → eskalacija), ne osloniti se na jednu kontrolu.
 
+
+---
+
+## Bonus
+
+Bonus lanac "Poslednji build" (BN2B/BN2C/BN2D) je u zasebnom fajlu: [BONUS.md](BONUS.md) *(u toku)*.
